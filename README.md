@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://gamalaldin-i.github.io/G-Portfolio/">Portfolio</a> ·
+  <a href="https://g-portfolio-sand.vercel.app/">Portfolio</a> ·
   <a href="https://linkedin.com/in/gamal-hataba-84a296240">LinkedIn</a> ·
   <a href="mailto:htbtjmal2013@gmail.com">Email</a> ·
   <a href="https://wa.me/201117559874">WhatsApp</a>
